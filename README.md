@@ -42,3 +42,25 @@ python lab.py patch dump.bin output.bin --offset 0x10 --old "00 FF" --new "12 34
 
 ## حدود السلامة
 هذه نسخة تحليل ملفات فقط. لا تتصل بمبرمج EEPROM، ولا تقرأ/تكتب الشريحة، ولا تفلّش ESP32 أو Arduino. قبل أي عمل على العتاد يجب معرفة رقم القطعة الكامل، ورقة البيانات، جهد التشغيل، نوع الواجهة، التوصيلات، ومبرمج متوافق. لا توصل 5V إلى شريحة 3.3V. احتفظ دائماً بنسخة أصلية غير معدلة.
+
+
+## English overview
+
+**ELECTRONICS-DUMP-LAB** is a Python-based firmware and binary DUMP analysis toolkit for Android and Termux. It provides read-only analysis tools for EEPROM and Flash dump files, including file information, SHA-256 hashing, entropy analysis, byte distribution, block summaries, hexadecimal viewing, byte-pattern search, file comparison, backups, Intel HEX validation, signature scanning, and safe patching of a separate output copy.
+
+### Supported analysis topics
+
+- EEPROM and SPI Flash dump analysis
+- 24xx I2C, 25xx SPI, and 93xx Microwire chip-family reference database
+- Firmware and binary file inspection
+- SHA-256 checksum and entropy analysis
+- Hex viewer, byte search, and binary comparison
+- Intel HEX validation and signature scanning
+- Backup and separate-copy patch workflow
+- Android and Termux command-line usage
+
+### Project keywords
+
+Firmware dump analyzer, EEPROM dump analysis, SPI Flash, I2C EEPROM, Microwire EEPROM, binary file analyzer, firmware inspection, HEX editor, SHA-256, entropy analysis, Android Termux, Python electronics repair tools.
+
+**Safety:** This project analyzes files only. It does not connect to or program physical EEPROM/Flash chips and does not flash microcontrollers.
