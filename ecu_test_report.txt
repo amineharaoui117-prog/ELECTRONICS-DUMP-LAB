@@ -1,0 +1,19 @@
+tool: ELECTRONICS-DUMP-LAB
+version: 0.5.0
+file: test.bin
+size_bytes: 512
+sha256: dfafb07d989638c6bd8b73ce7b20b8f302166d9aed89ab832fc8727ebf96c09e
+system_category: AUTO
+system_label: غير محدد
+entropy_bits_per_byte: 4.9816
+zero_percent: 0.2
+ff_percent: 50.2
+first_32_bytes_hex: FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+
+ASCII strings:
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+
+Limitations:
+الفئة اختيار المستخدم وليست تحديداً آلياً للوحدة.
+Entropy والسلاسل النصية لا تثبت الشركة أو الطراز أو نوع الشريحة.
+لا يوجد اتصال بالسيارة أو كتابة أو تفليش أو فك تشفير.

@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "notice": "قاعدة مرجعية أولية. حجم الملف وحده لا يثبت نوع الشريحة أو الشركة أو إعدادات الجهد والعنوان.",
+  "chips": [
+    {
+      "family": "I2C 24xx",
+      "part": "24C01",
+      "capacity_bytes": 128,
+      "organization": "128 x 8",
+      "interface": "I2C",
+      "notes": "قد تختلف تفاصيل العنوان والجهد حسب الشركة واللاحقة."
+    },
+    {
+      "family": "I2C 24xx",
+      "part": "24C02",
+      "capacity_bytes": 256,
+      "organization": "256 x 8",
+      "interface": "I2C",
+      "notes": "شائعة في وحدات صغيرة؛ لا يمكن تأكيدها من dump وحده."
+    },
+    {
+      "family": "I2C 24xx",
+      "part": "24C04",
+      "capacity_bytes": 512,
+      "organization": "512 x 8",
+      "interface": "I2C",
+      "notes": "قد تستخدم بتات عنوان إضافية حسب التصميم."
+    },
+    {
+      "family": "I2C 24xx",
+      "part": "24C08",
+      "capacity_bytes": 1024,
+      "organization": "1024 x 8",
+      "interface": "I2C",
+      "notes": "تحقق من ورقة بيانات الشركة المصنعة."
+    },
+    {
+      "family": "I2C 24xx",
+      "part": "24C16",
+      "capacity_bytes": 2048,
+      "organization": "2048 x 8",
+      "interface": "I2C",
+      "notes": "تحقق من طريقة العنونة قبل أي اتصال."
+    },
+    {
+      "family": "I2C 24xx",
+      "part": "24C32",
+      "capacity_bytes": 4096,
+      "organization": "4096 x 8",
+      "interface": "I2C",
+      "notes": "غالباً عنوان ذاكرة داخلي 16-bit، حسب الطراز."
+    },
+    {
+      "family": "I2C 24xx",
+      "part": "24C64",
+      "capacity_bytes": 8192,
+      "organization": "8192 x 8",
+      "interface": "I2C",
+      "notes": "تحقق من الجهد والعنوان."
+    },
+    {
+      "family": "I2C 24xx",
+      "part": "24C128",
+      "capacity_bytes": 16384,
+      "organization": "16384 x 8",
+      "interface": "I2C",
+      "notes": "تحقق من ورقة البيانات."
+    },
+    {
+      "family": "I2C 24xx",
+      "part": "24C256",
+      "capacity_bytes": 32768,
+      "organization": "32768 x 8",
+      "interface": "I2C",
+      "notes": "تحقق من ورقة البيانات."
+    },
+    {
+      "family": "I2C 24xx",
+      "part": "24C512",
+      "capacity_bytes": 65536,
+      "organization": "65536 x 8",
+      "interface": "I2C",
+      "notes": "تحقق من ورقة البيانات."
+    },
+    {
+      "family": "SPI 25xx",
+      "part": "25LC040",
+      "capacity_bytes": 512,
+      "organization": "512 x 8",
+      "interface": "SPI",
+      "notes": "مثال من عائلة Microchip؛ لا تعمم التوصيلات على كل الشرائح."
+    },
+    {
+      "family": "SPI 25xx",
+      "part": "25LC256",
+      "capacity_bytes": 32768,
+      "organization": "32768 x 8",
+      "interface": "SPI",
+      "notes": "مثال مرجعي؛ تحقق من الشركة واللاحقة والجهد."
+    },
+    {
+      "family": "SPI 25xx",
+      "part": "W25Q32",
+      "capacity_bytes": 4194304,
+      "organization": "4 MiB",
+      "interface": "SPI/QSPI",
+      "notes": "سعة 32 Mbit؛ قد تختلف أوضاع التشغيل والجهد."
+    },
+    {
+      "family": "SPI 25xx",
+      "part": "W25Q64",
+      "capacity_bytes": 8388608,
+      "organization": "8 MiB",
+      "interface": "SPI/QSPI",
+      "notes": "سعة 64 Mbit؛ تحقق من ورقة البيانات."
+    },
+    {
+      "family": "Microwire 93xx",
+      "part": "93C46",
+      "capacity_bytes": 128,
+      "organization": "1Kbit; x8 أو x16 حسب OR",
+      "interface": "Microwire",
+      "notes": "السعة الفعلية وتنظيم x8/x16 يعتمدان على إعداد OR والطراز."
+    },
+    {
+      "family": "Microwire 93xx",
+      "part": "93C56",
+      "capacity_bytes": 256,
+      "organization": "2Kbit; x8 أو x16 حسب OR",
+      "interface": "Microwire",
+      "notes": "تحقق من وضع التنظيم قبل تفسير dump."
+    },
+    {
+      "family": "Microwire 93xx",
+      "part": "93C66",
+      "capacity_bytes": 512,
+      "organization": "4Kbit; x8 أو x16 حسب OR",
+      "interface": "Microwire",
+      "notes": "تحقق من ورقة البيانات وإعداد OR."
+    }
+  ]
+}
