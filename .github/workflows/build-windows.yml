@@ -1,0 +1,47 @@
+
+name: Build Windows EXE
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build ELECTRONICS-DUMP-LAB
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout project
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-desktop.txt
+
+      - name: Check Python files
+        run: |
+          python -m py_compile desktop.py
+          python -m py_compile gui/desktop.py
+          python -m py_compile loader.py
+
+      - name: Build Windows EXE
+        run: |
+          python -m PyInstaller --noconfirm --clean --windowed --name ELECTRONICS-DUMP-LAB desktop.py
+
+      - name: Upload Windows EXE
+        uses: actions/upload-artifact@v4
+        with:
+          name: ELECTRONICS-DUMP-LAB-Windows
+          path: dist/ELECTRONICS-DUMP-LAB.exe
+          if-no-files-found: error
